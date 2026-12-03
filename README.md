@@ -71,4 +71,9 @@ Aplicação web completa para organização de demandas, controle de status e ac
 
 ---
 
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=dsdaniel-santana&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="150" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dsdaniel-santana&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
+</div>
+
 
